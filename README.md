@@ -8,6 +8,7 @@ I build software in Swift, TypeScript, and Node.js. If you have a minute, start 
 | [Upload recovery in TypeScript](#upload-recovery-in-typescript) | A browser retries the same drawing through three different failures. |
 | [Game content validation in Node.js](#game-content-validation-in-nodejs) | A rejected scene comes back with an authored replacement the client can use. |
 | [Journal recovery across services](#journal-recovery-across-services) | Sign in again after a restart and ask a question about the same saved entries. |
+| [Book order cancellation in Python](https://github.com/kunleulysses/kunleulysses/tree/main/work-samples/book-foundry) | Try every possible next state for a canceled book order. Only content deletion is allowed. |
 
 ### Release decisions in Swift
 
